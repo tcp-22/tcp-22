@@ -14,7 +14,9 @@ On weekends, I work on cars. I also founded **BevinLabs** to help people decide 
 
 ## How I build
 
-I build agents in **Python** with **LangChain** and **LangGraph**. When an answer looks wrong, I use **LangSmith** to compare what the tool returned with what the agent said.
+I build agents in **Python** with **LangChain**, **LangGraph** and the **Deep Agents** harness.
+
+When an answer looks wrong, I use **LangSmith** to compare what the tool returned with what the agent said. I use **LangSmith Engine** to spot recurring issues and review suggested fixes.
 
 ## Talks & writing
 
